@@ -11,3 +11,17 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.image {
+  width: 10rem;
+  padding: 2rem;
+}
+
+.title {
+  text-decoration:underline;
+  font-weight: 600;
+  font-size: larger;
+}
+
+.desc {
+  text-align: left;
+}
