@@ -25,3 +25,21 @@ code {
 .desc {
   text-align: left;
 }
+
+
+Button {
+  background-color: rgb(222, 222, 255);
+  border: 2px solid rgb(89, 89, 131);
+  font-size: larger;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 0 5rem;
+  justify-items: center;
+}
+

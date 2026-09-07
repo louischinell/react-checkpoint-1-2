@@ -1,26 +1,25 @@
+import { useState } from 'react';
 import './App.css';
-import Name from './components-prod/Name';
-import Price from './components-prod/Price';
-import Description from './components-prod/Description';
-import Image from './components-prod/Image';
+import Product from './Product';
+import PlayerList from './components-fifa/PlayerList';
+import Button from 'react-bootstrap/Button';
+import Player from './components-fifa/Player';
 
 function App() {
-  let name = 'John'
+const [state, setState] = useState(null)
 
   return (
     <div className="App">
-        
-      <div className='card'>
-        <Name />
-        <Image />
-        <Description />
-        <Price />
-      </div>
-      <div>
-        <p>Hello, {name || 'there'}!</p>
-        {name ? <img alt='' src='https://img.magnific.com/vecteurs-libre/banniere-invitation-moderne-lettres-bienvenue-colorees_1017-50216.jpg?semt=ais_hybrid&w=740&q=80' /> : <></>}
-      </div>
-     
+      <h2>Click on the button for the corresponding checkpoint</h2>
+        <Button onClick={() => setState('check1')} variant="outline-info" size="lg">
+          Checkpoint 1 (basics)
+        </Button> 
+        <Button onClick={() => setState('check2')} variant="outline-info" size="lg">
+          Checkpoint 2 (Football cards)
+        </Button>
+
+     {state === 'check1' ? <Product /> : null}
+     {state === 'check2' ? <PlayerList/> : null}
     </div>
   );
 }

@@ -7,7 +7,28 @@
   pointer-events: none;
 }
 
-.card {
+.playerCard {
+  padding: 0;
+  background-color: rgb(145, 176, 226);
+  border: 4px dotted rgb(73, 68, 106);
+  border-radius: 15px;
+  margin: 1rem;
+}
+
+.playerCard img {
+  background-color: aliceblue;
+}
+
+.playerCard hr {
+  border: 2px solid rgb(73, 68, 106);
+}
+
+.playerCard span {
+  font-size: small;
+  margin: 0;
+}
+
+.product {
   background-color: rgb(191, 199, 237);
   max-width: 50%;
   margin: 2rem auto;
